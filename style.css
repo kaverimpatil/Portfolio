@@ -1,61 +1,71 @@
 body {
   font-family: Arial, sans-serif;
-  margin: 0;
   background-color: #f4f6f8;
-  color: #333;
-  text-align: center;
+  display: flex;
+  justify-content: center;
+  padding-top: 50px;
 }
 
-header {
-  background-color: #1e293b;
+.container {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 380px;
+}
+
+h2 { text-align: center; margin-bottom: 20px; }
+
+.input-group { display: flex; gap: 10px; }
+
+input[type="text"] {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  background: #007bff;
   color: white;
-  padding: 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover { background: #0056b3; }
+
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin: 15px 0;
+}
+
+.filters button { background: #e0e0e0; color: #333; padding: 6px 12px; }
+.filters button.active { background: #007bff; color: white; }
+
+ul { list-style: none; padding: 0; }
+
+li {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid #eee;
 }
 
-header a {
-  color: white;
-  margin-left: 15px;
-  text-decoration: none;
+li.completed span {
+  text-decoration: line-through;
+  color: gray;
 }
 
-section {
-  padding: 40px 20px;
+.actions button {
+  padding: 5px 8px;
+  font-size: 12px;
+  margin-left: 5px;
 }
 
-.skills-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 15px;
-  max-width: 700px;
-  margin: auto;
-}
-
-.card {
-  background: rgb(177, 91, 91);
-  padding: 20px;
-  border-radius: 8px;
-  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-}
-
-footer {
-  background-color: #476390;
-  color: rgb(124, 85, 85);
-  padding: 20px;
-}
-
-footer a {
-  color: #01121a;
-  text-decoration: none;
-}
-
-@media (max-width: 600px) {
-  header {
-    flex-direction: column;
-  }
-  .skills-grid {
-    grid-template-columns: 1fr;
-  }
-}
+.edit-btn { background: #ffc107; color: black; }
+.delete-btn { background: #dc3545; }
